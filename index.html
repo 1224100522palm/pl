@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    
+    <link rel="stylesheet" 
+          href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css" 
+          integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" 
+          crossorigin="anonymous">
+
+    <title>Ruta de Aprendizaje de Mendix </title>
+
+    <style>
+      
+      .navbar-vino {
+        background-color: #8B0046; 
+      }
+      .navbar-vino .nav-link,
+      .navbar-vino .navbar-brand {
+        color: #fff !important;
+      }
+      .navbar-vino .nav-link:hover {
+        color: #FFD1DC !important; 
+      }
+
+      .bg-rosa {
+        background-color: #F8BBD0 !important; 
+      }
+
+      .btn-vino {
+        background-color: #C2185B;
+        color: white;
+      }
+      .btn-vino:hover {
+        background-color: #880E4F;
+        color: #FFD1DC;
+      }
+
+      footer {
+        background-color: #6A1B4D;
+      }
+
+      body {
+        padding-top: 70px; 
+      }
+    </style>
+  </head>
+  <body>
+
+    
+    <nav class="navbar navbar-expand-lg navbar-vino fixed-top">
+      <a class="navbar-brand" href="#">Mendix</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" 
+              data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" 
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon">≡</span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav ml-auto">
+          <a class="nav-item nav-link active" href="#mod1">Módulo 1</a>
+          <a class="nav-item nav-link" href="#mod2">Módulo 2</a>
+          <a class="nav-item nav-link" href="#mod3">Módulo 3</a>
+        </div>
+      </div>
+    </nav>
+
+    
+    <div class="jumbotron text-center bg-rosa">
+      <h1 class="display-4">Ruta de Aprendizaje Mendix</h1>
+      <a class="btn btn-vino btn-lg" href="#mod1" role="button">Comenzar</a>
+    </div>
+
+    <section id="mod1" class="container mt-4">
+      <h1>Módulo 1 - Introducción</h1>
+      <h2>1.1 Bienvenido</h2>
+      <p>
+        Esta ruta de aprendizaje es para todos aquellos que quieran aprender a crear aplicaciones con la plataforma Mendix. 
+        Independientemente de si tienes conocimientos técnicos o no, al finalizar esta ruta de aprendizaje, podrás usar Mendix y crear aplicaciones increíbles.
+      </p>
+      <p>
+        La ruta de aprendizaje de Rapid Developer consta de diez módulos. Cada módulo consta de varias unidades más pequeñas, como explicaciones, tareas y evaluaciones de conocimientos. 
+        Le recomendamos completar todas las tareas, ya que le brindarán experiencia práctica con Mendix.
+      </p>
+
+      <h2>1.2 La interfaz de la Academia</h2>
+      <p>
+        La Academia ofrece una experiencia de aprendizaje visual e intuitiva, diseñada para ayudarte a alcanzar tus objetivos. Está compuesta por los siguientes elementos:
+      </p>
+
+      <h3>Módulos y conferencias</h3>
+      <ul>
+        <li>
+          <strong>Teoría:</strong> Los conceptos fundamentales se explican en clases teóricas. Se utiliza un caso práctico, la aplicación Jimmy's Learning, para ilustrar los temas. 
+          También se emplean ejemplos cotidianos para facilitar la comprensión de nociones abstractas como entidades y funciones. En algunos casos, se incluyen imágenes para visualizar mejor los procesos.
+        </li>
+        <li>
+          <strong>Práctica:</strong> Cada módulo incluye tareas y tutoriales con instrucciones paso a paso. Acompaña a Jimmy en la creación de su aplicación siguiendo historias de usuario. 
+          Si deseas un reto adicional, intenta completar las tareas sin consultar la guía y luego verifica tus resultados.
+        </li>
+        <li>
+          <strong>Resumen:</strong> Al final de cada módulo se presenta una síntesis de los contenidos abordados.
+        </li>
+        <li>
+          <strong>Prueba de conocimientos:</strong> Cada módulo incluye una prueba para evaluar lo aprendido. 
+          Puedes repetir la prueba tantas veces como desees, sin que afecte tu examen de certificación.
+        </li>
+      </ul>
+
+      <h3>Recursos</h3>
+      <ul>
+        <li>La versión más reciente de la aplicación Jimmy's Learning, útil para revisar tu trabajo o continuar con la capacitación si tu propia app presenta errores.</li>
+        <li>Archivos de Excel que puedes importar a tu proyecto.</li>
+        <li>Una aplicación de solución final para comparar y validar tu trabajo.</li>
+      </ul>
+
+      <h3>Comentario</h3>
+      <ul>
+        <li>Puedes enviar comentarios utilizando el botón <em>Comentarios</em> en la pantalla.</li>
+        <li>Al final del recorrido de aprendizaje, ofrecemos una encuesta con tus comentarios generales.</li>
+      </ul>
+
+      <h2>1.3 Ecosistema de Mendix</h2>
+      <p>Mendix ofrece una variedad de herramientas que puedes usar para crear y administrar tus aplicaciones:</p>
+      <img src="3aztHP5qkFt80YIyGzR4KshyXBxxOqPgoFeBkiv1dsILMFMHBw" alt="" width="400">
+      <ul>
+        <li><strong>Portal de Mendix:</strong> Entorno principal para crear, gestionar aplicaciones y colaborar con tu equipo.</li>
+        <li><strong>Marketplace:</strong> Espacio para descargar Mendix Studio Pro, widgets y módulos personalizados.</li>
+        <li><strong>Atlas UI:</strong> Proporciona elementos de diseño listos para usar.</li>
+        <li><strong>Mendix Studio Pro:</strong> Editor principal con vista WYSIWYG, lógica, seguridad e integraciones externas. Soporta código en Java y JavaScript.</li>
+      </ul>
+
+      <h3>1.3.1 Descarga Mendix Studio Pro</h3>
+      <p>
+        Mendix Studio Pro se instala en el ordenador tras descargarlo del Marketplace. 
+        Accede aquí e instala Studio Pro 10.0.0 en tu ordenador. 
+        <img src="Ud7UrNZBOU1hqYgTS94Pgurd37a0uFkdYuj0tsfLDAMGthhD0L" alt="" width="400">
+        <br>
+        Consulta la guía oficial en: <a href="https://docs.mendix.com/refguide/install/">https://docs.mendix.com/refguide/install/</a>
+
+      </p>
+
+      <h3>1.3.2 Configurar su perfil de comunidad</h3>
+      <p>
+        En el Portal de Mendix, selecciona tu avatar y edita tu perfil. Allí puedes agregar habilidades, un resumen personal y cambiar tu foto de perfil. 
+        Al completar esta ruta y aprobar el examen, obtendrás la insignia verde de <strong>Desarrollador Rápido</strong>.
+        <img src="eKxsTsJ1bWwUVWFY6z9LlE3auoWqs9JrcoakhsaQvILyd6iXXG" alt="" width="400">
+      </p>
+
+      <h2>1.4 Resumen</h2>
+      <p>
+        En este módulo, te familiarizaste con la interfaz de la Academia, aprendiste sobre la plataforma Mendix, descargaste Studio Pro y configuraste tu perfil en la Comunidad Mendix.
+      </p>
+
+     
+      <div class="questions mt-4">
+        <h3>Preguntas de Evaluación</h3>
+        <p><strong>Pregunta 1:</strong> ¿Qué es Mendix Studio Pro?<br>
+          - <em>Una herramienta para crear, desarrollar e implementar aplicaciones innovadoras a la velocidad de la luz.</em></p>
+
+        <p><strong>Pregunta 2:</strong> ¿Quieres compartir algo en Marketplace solo con tu empresa?<br>
+          - <strong>Respuesta:</strong> Sí</p>
+
+        <p><strong>Pregunta 3:</strong> ¿Dónde puedes hacer preguntas a tus colegas?<br>
+          - <strong>Respuesta:</strong> Comunidad</p>
+      </div>
+      
+    </section>
+
+    <section id="mod2" class="container mt-4">
+      <h1>Módulo 2: Colabora con tu equipo</h1>
+      <p>En este módulo, explorará cómo Mendix admite la metodología Agile y permite la colaboración entre TI y empresas.</p>
+
+  <h1>2.1 Gestión del Ciclo de Vida de Aplicaciones (ALM) con Mendix</h1>
+  <p>La Gestión del Ciclo de Vida de Aplicaciones (ALM) es el proceso completo de creación, evolución y retiro de una aplicación. Mendix acompaña todas las fases del ciclo, facilitando la colaboración entre equipos de negocio y tecnología.</p>
+
+  <p><strong>Fases del ciclo ALM:</strong></p>
+  <ul>
+    <li><strong>Captura:</strong> Inicio del proceso con ideas y colaboración usando herramientas como Buzz para encuestas, preguntas y decisiones.</li>
+    <li><strong>Desarrollo:</strong> Trabajo en equipo en Studio Pro, con control de versiones y sincronización mediante el Portal de Mendix y Team Server.</li>
+    <li><strong>Despliegue:</strong> Publicación rápida de la app con un solo clic, accesible desde cualquier dispositivo.</li>
+    <li><strong>Iteración / Retroalimentación:</strong> Los usuarios dan feedback desde la app, que los desarrolladores reciben para iniciar nuevas mejoras.</li>
+    <img src="gz2oGwIpihusgh3I3uuKTCPkQrjeQC4ZSA6TmNDSaZZTEJqwZS" alt="" width="400">
+  </ul>
+
+  <p><strong>Ventajas de Mendix en ALM:</strong></p>
+  <ul>
+    <li>Apoya cada etapa del ciclo, no solo el despliegue.</li>
+    <li>Fomenta la innovación rápida mediante iteración continua.</li>
+    <li>Une equipos multifuncionales y crea un lenguaje común entre negocio y TI.</li>
+  </ul>
+  <p><strong>Crear una nueva aplicación</strong></p>
+  <ul>
+    <li>Es hora de crear tu proyecto de aplicación, para que puedas planificar el trabajo que debe realizarse y construir la aplicación. </li>
+
+    <li>Descargue, instale y ejecute Studio Pro 10.0.0 .</li>
+
+    <li>Haga clic en Crear nueva aplicación y seleccione el punto de inicio Aplicación web en blanco .</li>
+
+    <li>Haga clic en Usar este punto de partida y proporcione el nombre de la aplicación, una descripción y un ícono descriptivo.</li>
+
+    <li>¡Haga clic en Crear aplicación y espere a que Mendix haga su magia preparando su aplicación!</li>
+
+    <li>Una vez que la aplicación esté abierta en Studio Pro, visualice su aplicación en el Portal de Mendix haciendo clic en el botón Panel de proyecto en la parte superior derecha de Studio Pro (junto al ícono del carrito de compras). </li>
+    
+    <li>Haz clic en el nombre de tu aplicación en el portal para ver el Buzz de la aplicación . Es como una cronología del desarrollo de la aplicación LearnNow Training Management.</li>
+    </ul>
+
+  <h1>2.2 Nuestro caso de Uso: LearnNow</h1>
+  <p><strong>El Problema:</strong><br>
+  Jimmy es el director de la empresa LearnNow, que imparte diversas clases. Actualmente utiliza Excel para gestionar los cursos de formación que ofrece la empresa. A medida que LearnNow crece, se vuelve cada vez más difícil mantener una visión clara de todos los cursos y de las personas que los toman.</p>
+
+  <p><strong>La Solución:</strong><br>
+  Jimmy ha decidido usar una aplicación para llevar el control de todo. Quiere poder registrar fácilmente nuevos participantes, ingresar nuevos cursos en el sistema y programarlos rápidamente en su agenda. Los instructores también se beneficiarán de tener una visión clara de cuándo deben impartir cada clase.</p>
+
+  <p>Durante el resto de este recorrido de aprendizaje, ¡ayudarás a Jimmy a crear la aplicación de sus sueños!</p>
+
+  <p>Jimmy tiene un amigo que trabaja como Product Owner en una empresa de TI y otro que es Diseñador UX. Les llama para pedir consejo y le dicen lo siguiente:</p>
+  <ul>
+    <li>Trabaja en Agile</li>
+    <li>Crea una lista clara de requisitos</li>
+    <li>Involucra a un Diseñador UX desde el principio</li>
+  </ul>
+
+  <h1>2.3 Metodología de Proyecto</h1>
+  <p>Durante muchos años, los desarrolladores de software utilizaron métodos definidos para trabajar y gestionar proyectos, como el modelo Waterfall (en cascada). Los requisitos se definían al inicio del proyecto y el trabajo se planificaba para un periodo prolongado.</p>
+
+  <p>Sin embargo, las necesidades del mercado cambian rápidamente y los requisitos de los proyectos pueden volverse más complejos. Metodologías como Waterfall no pueden responder a los desafíos de forma oportuna. En 2012, Gartner publicó un estudio titulado <em>El fin del Waterfall como lo conocemos</em>, mostrando que cuanto más largo es un proyecto en cascada, mayor es el riesgo.</p>
+
+  <p>Desarrollar aplicaciones transformadoras requiere experimentación rápida, iteración frecuente y colaboración estrecha entre negocio y TI. La solución moderna a estos problemas se llama desarrollo Agile. Con Agile, se mejora la productividad y los resultados del proyecto al priorizar la velocidad y la agilidad.</p>
+
+  <p><strong>¿Qué es Agile?</strong><br>
+  Agile es un término general que agrupa varios enfoques de desarrollo de software iterativos e incrementales, que utilizan ciclos cortos de desarrollo. Está diseñado para que todas las partes puedan dar retroalimentación mientras se desarrolla el software.</p>
+
+  <p><strong>Ejemplos de marcos Agile:</strong></p>
+  <ul>
+    <li>Scrum</li>
+    <li>Kanban</li>
+    <li>Extreme Programming</li>
+  </ul>
+
+  <h1>2.4 Roles en la Aplicación</h1>
+  <p>En Scrum, es importante contar con equipos pequeños y multifuncionales. Esto permite una comunicación más efectiva, documentación más sencilla y una transferencia de conocimiento más rápida.</p>
+
+  <p>Cada proceso Scrum necesita algunos roles clave para tener éxito: el <strong>Product Owner</strong>, el <strong>Scrum Master</strong> y el <strong>Equipo de Desarrollo</strong>. En conjunto, estos roles forman el <strong>Equipo Scrum</strong>.</p>
+
+  <p><strong>Roles en Scrum:</strong></p>
+  <>
+    <li><strong>Product Owner:</strong> Define visión, requisitos y mantiene alineados a los interesados.</li>
+    <li><strong>Scrum Master:</strong> Asegura que se cumpla Scrum y elimina impedimentos externos.</li>
+    <li><strong>Equipo de Desarrollo:</strong> Construye la aplicación (ingenieros, diseñadores, arquitectos, testers).</li>
+    <img src="QDqMQb4x3hjQZAeKVIlCt3UjlxYG4niL195UJqvao15WFIggzh" alt="" width="400">
+  
+  </ul>
+
+  <h1>2.5 Construir un Equipo en Mendix</h1>
+  <p>Jimmy decide formar equipo con dos colegas y los invita a su proyecto en Mendix.</p>
+  <p><strong>Roles:</strong></p>
+  <ul>
+    <li><strong>Scrum Master:</strong> derechos administrativos y gestión de procesos.</li>
+    <li><strong>Business Engineers:</strong> desarrolladores en Mendix.</li>
+    <li><strong>Tester/Operador:</strong> monitorean rendimiento y despliegues.</li>
+    <li><strong>Usuario Final:</strong> interesados que aportan ideas pero no editan la app.</li>
+    <br>
+    <img src="wU59ELOquvg4j4geGkJqMbqpEtTgskDzjEqUNPd1dUm9F7fzFH" alt="" width="400">
+  
+  </ul>
+
+  <h1>2.6 Historias de Usuario</h1>
+  <p>Una historia de usuario es una forma de traducir las necesidades de tus usuarios en elementos en los que puedes trabajar. Se presenta en forma de una oración que describe las necesidades y su contexto. Verás el formato de esta oración al final de la lección. El objetivo de las historias de usuario es decidir en qué se debe trabajar antes de comenzar; ¡debes evitar tener que rehacer el trabajo debido a cambios de último minuto! Las historias de usuario también se pueden agrupar en fragmentos aún más grandes llamados epopeyas , que contienen varias historias.</p>
+  <p>Las nuevas historias de usuario se incorporarán al backlog del producto . El backlog del producto es una lista de tareas pendientes. Todos los miembros del equipo Scrum pueden añadir tareas al backlog del producto, pero es responsabilidad del Product Owner priorizarlas en la negociación con las partes interesadas.</p>
+  <p>Aquí hay tres cosas que debes tener en cuenta al crear una historia de usuario:
+
+  <li>¿Quién es el usuario final de mi aplicación? [tipo de usuario]</li>
+  <li>¿Qué debe hacer el usuario final? [valor comercial]</li>
+  <li>¿Cómo puedo ayudarles a hacer eso? [qué]</li>
+</p>
+
+  <h1>2.7 Historia de Usuario de Jimmy</h1>
+  <p>Tipo de usuario</p> <br>
+  <p>La aplicación está creada principalmente para el propio Jimmy. Profesores y estudiantes también deberían poder ver partes de la aplicación.</p>
+  <br>
+  <p>Valor Empresarial</p>
+  <li>Jimmy quiere estar al tanto de las distintas capacitaciones que ofrece su empresa. Quiere mantener todas sus capacitaciones actualizadas. Quiere poder añadir nuevos cursos, asignarles profesores y programarlos a lo largo del tiempo.</li>
+  <li>Los profesores quieren saber cuándo es la próxima clase que deben impartir, junto con una lista de los estudiantes que participan para prepararse adecuadamente. </li>
+  <li>Los estudiantes quieren poder ver una descripción general de los cursos disponibles y cuándo están programados.</li>
+  <br>
+  <p>Resultado</p>
+  <p>Según los tipos de usuarios, los valores comerciales y las necesidades anteriores, podemos resumir las siguientes historias de usuarios para la aplicación de Jimmy:</p>
+  <li>Según los tipos de usuarios, los valores comerciales y las necesidades anteriores, podemos resumir las siguientes historias de usuarios para la aplicación de Jimmy:</li>
+  <li>Como administrador, quiero poder editar una capacitación, para poder mantener mis capacitaciones actualizadas</li>
+  <li>Como profesor, necesito poder ver la dirección de correo electrónico de cada participante, para poder enviarles sus certificados de participación.</li>
+  <h1>2.8 Crear un Wireframe</h1>
+  <p>Un wireframe permite visualizar funciones básicas antes de construir la app. Jimmy y su equipo diseñan:</p>
+  <ul>
+    <li>Menú principal con “Cursos”.</li>
+    <li>Vista general de cursos.</li>
+    <li>Panel para agregar cursos.</li>
+  </ul>
+
+  <h1>2.9 Épicas en Mendix</h1>
+  <p>Las historias se gestionan en Épicas, con tablero, planificación, backlog y archivo. Se pueden agrupar por tipo de usuario o funcionalidad.</p>
+  <p>Junta</p>
+  <img src="qOFRW337iVN8tSfBRKNHGNWEAlaz6MgrMuTdLsS1GGzi8PBtro" alt="" width="400">
+  <p>Aquí puedes consultar el estado actual de tu Sprint Activo. De un vistazo, puedes ver la cantidad de historias en el tablero y quién está trabajando en qué. </p>
+  <p>Planificación</p>
+  <img src="4K965plU1QAy0BCcINJGovogh4NNdStx5zQpMBaRFGxKzwIacD" alt="" width="400">
+  <p>La página de Planificación es donde organizarás tu trabajo y refinarás o planificarás historias para los próximos sprints. </p>
+  <p>Épicas</p>
+  <img src="RYZSdlYUz0ZcocvVpJNwbfagR5eaqj34WytU9aZQlduLMBSFLe" alt="" width="400">
+  <p>Clasificar tus historias de usuario en épicas es una buena manera de obtener una mejor visión general de las principales funcionalidades de tu proyecto. Desde cada épica, puedes añadir y eliminar historias de usuario, asignarles propietarios y consultar el progreso de las historias completadas.</p>
+  <p>Archivo</p>
+  <img src="NvP0V5Xp5JbMjPBrDUqQNq2OqzmdJtQPNtzUg258Xif9UtBmW9" alt="" width="400">
+  <p>Una vez finalizado un sprint, todas las historias completadas se moverán al Archivo. El contenido de esa página no se puede editar y su función principal es seguir el progreso de una historia y saber qué sucedió durante su desarrollo y finalización.</p>
+
+  <h1>2.10 Agregar Historias de Usuario</h1>
+  <p>Puedes crear una historia desde dos lugares en Épicas: desde la página del Tablero o desde la página de Planificación. Simplemente haz clic en el botón "Crear historia" en la barra de acciones superior derecha.</p>
+   <img src="vlyvFQBOJxauXXfzKIscSOY1rHG5PpbM5hqd5WtJZOy5r1FNEE" alt="" width="400">
+  <p>Los puntos de la historia representan el esfuerzo necesario para completar esa historia de usuario.</p>
+  <img src="j141HAcJfBlFTJXrBitodKLewFMQWKVZW5R9DYaGbyXhYHHPqj" alt="" width="400">
+
+  <h1>Preguntas Contestadas - Evaluación Mendix</h1>
+  <div class="question">
+    <p><strong>Pregunta 1:</strong><br>
+    ¿Puedes crear una nueva aplicación desde el Portal de Mendix?</p>
+    <p><span class="correct">Respuesta correcta:</span> Verdadero</p>
+  </div>
+
+  <div class="question">
+    <p><strong>Pregunta 2:</strong><br>
+    Si un equipo Scrum se queda atascado por factores fuera de su control, ¿quién es responsable de eliminar esos impedimentos?</p>
+    <p><span class="correct">Respuesta correcta:</span> El Scrum Master</p>
+  </div>
+
+  <div class="question">
+    <p><strong>Pregunta 3:</strong><br>
+    Un factor crítico de éxito para las empresas que trabajan con Mendix es:</p>
+    <p><span class="correct">Respuesta correcta:</span> Trabajar en equipos pequeños y multifuncionales</p>
+    </section>
+
+  <section id="mod3" class="container mt-4">
+    <h1>Módulo 3: Explorar Mendix Studio Pro</h1>
+    <p>En este módulo, aprenderás a crear tu primera página en Mendix Studio Pro, configurar botones, vincular navegación, trabajar con Team Server y gestionar el control de versiones.</p>
+    <img src="wh7bcREj1fU6BcW5KEz3KTvT7M1Q9wUilBh0lrkpjrngP7IBJ9" alt="" width="400">
+    <p>Eche un vistazo a algunos wireframes más detallados que se le ocurrieron a Jimmy:</p>
+    <img src="IpBQfiftet6xiGtndbWXMKnpOWLcxvFtVws4dt2fHuvPC4pXH4" alt="" width="400">
+
+
+  <h1>3.1 Explorar Mendix Studio Pro</h1>
+  <p>Mendix Studio Pro es la herramienta principal de modelado para crear aplicaciones.</p>
+  <ul>
+    <li>Método WYSIWYG: arrastrar y soltar.</li>
+    <li>Atlas UI: patrones de diseño responsivos.</li>
+  </ul>
+
+  <p><strong>Elementos principales de la interfaz:</strong></p>
+  <ul>
+    <li>Barra superior: Archivo, Editar, Ver, Aplicación, Ejecutar, Control de versiones, Idioma, Ayuda.</li>
+    <li>Exploradores (izquierda): Aplicaciones y páginas.</li>
+    <li>Editor central: creación de páginas y microflujos.</li>
+    <li>Panel derecho: Propiedades y Caja de herramientas.</li>
+    <li>Parte inferior: pestañas de Cambios, Errores y Bot de Mejores Prácticas.</li>
+     <img src="0lHJKm6uEh5Louvbfdcuxb92GiXoY9Kq8jxVYXoRlOcdjdHeg8" alt="" width="400">
+
+  </ul>
+
+  <h1>3.2 Crear la Página de Inicio</h1>
+  <ul>
+    <li>Cambiar el título inicial de la página de Inicio a "Gestión de Capacitación de LearnNow".</li>
+    <li>Usar widgets de cuadrícula de diseño para estructurar la página.</li>
+    <li>Preparar espacio para los botones del wireframe.</li>
+  </ul>
+
+  <h1>3.3 Columnas y Filas</h1>
+  <ul>
+    <li>Cuadrícula de diseño: organiza filas y columnas (máximo 12 columnas por fila).</li>
+    <img src="0lHJKm6uEh5Louvbfdcuxb92GiXoY9Kq8jxVYXoRlOcdjdHeg8" alt="" width="400">
+
+    <li>Responsividad: las páginas se adaptan automáticamente a escritorio, tablet y móvil.</li>
+    <img src="1oPZmPlvrk1wZO5WdQECZczhOW77BrKP1f6U0kpYBlhQDwsVjI" alt="" width="400">
+
+    <li>Contenedores: agrupan widgets y permiten aplicar estilos, visibilidad y alineación.</li>
+    <img src="9JavgCclxsRHOvXtdCO6ktzPcz5HGKnjg9DPasUbLVHfo10bTt" alt="" width="400">
+
+  </ul>
+
+  <p><strong>Ejemplo en la app LearnNow:</strong></p>
+  <ul>
+    <li>4 columnas para Cursos, Ubicaciones, Profesores y Aprendices.</li>
+    <li>Configuración responsiva:
+      <ul>
+        <li>Escritorio: 4 columnas horizontales.</li>
+        <li>Tableta: columnas de ancho 6.</li>
+        <li>Móvil: columnas de ancho 12 (una debajo de la otra).</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h1>3.4 Botones</h1>
+  <ul>
+    <li>Uso de botones de acción.</li>
+    <li>Configuración:
+      <ul>
+        <li>Cursos (icono libro cerrado).</li>
+        <li>Ubicaciones (map-location-pin).</li>
+        <li>Profesores (user).</li>
+        <li>Aprendices (graduation-hat).</li>
+      </ul>
+    </li>
+    <li>Personalización: tamaño grande y ancho completo.</li>
+    <img src="kQLsbudXIJTY6NGroQUInTYjgAuhst6CVcCd0qTjF1P7fRirCc" alt="" width="400">
+
+  </ul>
+
+  <h1>3.5 Crear Páginas</h1>
+  <p>Se crean páginas tipo Lista (List template) con diseño Atlas_Default:</p>
+  <ul>
+    <li>Course_Overview → Resumen del curso.</li>
+    <li>Location_Overview → Resumen de la ubicación.</li>
+    <li>Teacher_Overview → Resumen del profesor.</li>
+    <li>Learner_Overview → Resumen del alumno.</li>
+    <img src="e8WsZ0DGUQCVUEA3qpuuRaSWzuyczvmvoXuXIXgoJLo4LKmrWy" alt="" width="400">
+
+  </ul>
+
+  <h1>3.6 Vincular Páginas a los Botones</h1>
+  <ul>
+    <li>Configurar en cada botón la acción “Al hacer clic” → Mostrar página.</li>
+    <li>Asociar cada botón con su página correspondiente.</li>
+  </ul>
+
+  <h1>3.7 Errores</h1>
+  <ul>
+    <li>Se muestran en tiempo real en el panel Errores.</li>
+    <li>Mientras existan errores, la aplicación no puede ejecutarse.</li>
+    <li>Ejemplo: al crear páginas nuevas sin entidad asociada.</li>
+  </ul>
+
+  <h1>3.8 Team Server</h1>
+  <p>Team Server es un repositorio de versiones en la nube de Mendix.</p>
+  <ul>
+    <li>Colaboración entre varios desarrolladores.</li>
+    <li>Mantener historial de cambios.</li>
+    <li>Trabajar con copias locales (working copy).</li>
+  </ul>
+
+  <h1>3.9 Cambios y Confirmación</h1>
+  <p><strong>Cambios:</strong></p>
+  <ul>
+    <li>Se muestran en el panel Cambios y en el Explorador de aplicaciones.</li>
+    <li>Tipos: modificados, eliminados, añadidos, movidos.</li>
+  </ul>
+
+  <p><strong>Confirmar:</strong></p>
+  <ul>
+    <li>Commit = enviar cambios al Team Server.</li>
+    <li>Buenas prácticas: confirmar pequeños bloques de trabajo.</li>
+    <li>Agregar mensaje descriptivo y asociarlo a la historia de usuario.</li>
+  </ul>
+
+  <p><strong>Actualizar:</strong></p>
+  <ul>
+    <li>Descargar cambios realizados por compañeros de equipo.</li>
+    <li>Se ejecuta automáticamente al hacer un commit si hay diferencias.</li>
+  </ul>
+
+  <h1>3.10 Confirmar Cambios</h1>
+  <ul>
+    <li>Menú → Control de versiones → Confirmar.</li>
+    <li>Aunque existan errores, es posible confirmar por primera vez.</li>
+    <li>Resultado: la copia local queda sincronizada con Team Server.</li>
+  </ul>
+
+  <h1>3.11 Revisión del Trabajo</h1>
+  <ul>
+    <li>Uso de paquetes de aplicación (.mpk) para importar instantáneas del proyecto.</li>
+    <li>Permite revisar soluciones oficiales y crear aplicaciones locales sin conexión al Team Server.</li>
+  </ul>
+
+  <h1>3.12 Recursos Disponibles</h1>
+  <ul>
+    <li>Solución del módulo 3 en distintas versiones de Mendix (Mx 10.0, 10.24, 11.0).</li>
+  </ul>
+
+  <h1>Preguntas Contestadas - Evaluación Mendix</h1>
+  <div class="question">
+    <p><strong>Pregunta 1:</strong><br>
+    Una página es responsiva cuando:</p>
+    <p><span class="correct">Respuesta correcta:</span> Funciona y se ve bien en todos los dispositivos.</p>
+  </div>
+
+  <div class="question">
+    <p><strong>Pregunta 2:</strong><br>
+    ¿Cuántas filas puede tener una página?</p>
+    <p><span class="correct">Respuesta correcta:</span> Tantas como necesites.</p>
+  </div>
+
+  <div class="question">
+    <p><strong>Pregunta 3:</strong><br>
+    Es posible colocar varios widgets en un contenedor.</p>
+    <p><span class="correct">Respuesta correcta:</span> Verdadero.</p>
+  </div>
+
+  <div class="question">
+    <p><strong>Pregunta 4:</strong><br>
+    Descargaste la última versión del proyecto desde Team Server e hiciste cambios. ¿Qué debes hacer para que tu equipo los vea?</p>
+    <p><span class="correct">Respuesta correcta:</span> Confirmar la aplicación en Team Server.</p>
+  </div>
+      
+    </section>
+
+</html>
